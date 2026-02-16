@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"my-mcp-server-1ca16623": {
+			"type": "stdio",
+			"command": "npm",
+			"args": [
+				"run",
+				"mcp:server"
+			]
+		}
+	},
+	"inputs": []
+}
